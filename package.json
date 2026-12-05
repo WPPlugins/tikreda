@@ -1,0 +1,16 @@
+{
+  "name": "tikreda",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Admin UI for the Tikreda WordPress plugin",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js src"
+  },
+  "devDependencies": {
+    "@babel/runtime": "^7.26.0",
+    "@wordpress/scripts": "30.6.0"
+  }
+}

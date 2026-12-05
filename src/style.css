@@ -1,0 +1,60 @@
+.flxc-tabs .components-tab-panel__tab-content {
+	padding-top: 16px;
+	max-width: 1100px;
+}
+.flxc-muted {
+	color: #646970;
+	font-weight: normal;
+}
+.flxc-pills {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+.flxc-pill {
+	background: #f0f6fc;
+	border: 1px solid #c5d9ed;
+	border-radius: 999px;
+	padding: 2px 10px;
+	font-size: 12px;
+}
+.flxc-pill.is-negative {
+	background: #fcf0f1;
+	border-color: #f0b8bd;
+}
+.flxc-search,
+.flxc-adjust,
+.flxc-type-row,
+.flxc-type-actions,
+.flxc-pages {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 8px;
+	margin-bottom: 16px;
+}
+.flxc-search .components-base-control {
+	min-width: 320px;
+}
+.flxc-type-row {
+	align-items: center;
+	margin-bottom: 8px;
+}
+.flxc-type-row .components-base-control {
+	min-width: 280px;
+}
+.flxc-card {
+	margin: 16px 0 24px;
+}
+.flxc-neg {
+	color: #b32d2e;
+	font-weight: 600;
+}
+.flxc-pos {
+	color: #00733a;
+	font-weight: 600;
+}
+.flxc-pages {
+	align-items: center;
+	margin-top: 12px;
+}
